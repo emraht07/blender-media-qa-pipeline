@@ -1,0 +1,21 @@
+{
+  "timestamp_utc": "2026-12-19T20:00:00Z",
+  "blender_version": "4.2.0",
+  "audited_objects": 1,
+  "errors": 0,
+  "warnings": 1,
+  "results": [
+    {
+      "object": "Prop_Chair",
+      "poly_count": 1240,
+      "issue_count": 1,
+      "issues": [
+        {
+          "code": "UNAPPLIED_SCALE",
+          "severity": "warning",
+          "detail": "Scale is (1.250, 1.250, 1.250); expected (1, 1, 1)."
+        }
+      ]
+    }
+  ]
+}
